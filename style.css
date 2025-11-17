@@ -1,0 +1,210 @@
+body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #fff5f7;
+      margin: 0;
+      padding: 0;
+    }
+
+    .featured-article {
+  background: white;
+  padding: 20px;
+  margin: 20px;
+  border-left: 6px solid blue;
+    }
+    header {
+      background-color: #d63384;
+      color: white;
+      padding: 20px;
+    }
+
+    .main-nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 0;
+      margin: 0;
+    }
+
+    .main-nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .main-nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 30px;
+      text-align: center;
+    }
+
+    .grid-layout {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      width: 80%;
+      max-width: 800px;
+      text-align: left;
+    }
+
+    .card h3 {
+      color: #d63384;
+    }
+
+    /* === Cycle Tracker Styles === */
+    .tracker {
+      background: #fff;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      width: 320px;
+      margin: 30px auto;
+      text-align: center;
+    }
+
+    .tracker h2 {
+      color: #d63384;
+      margin-bottom: 10px;
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+      color: #333;
+      font-weight: 500;
+    }
+
+    input {
+      margin-top: 5px;
+      padding: 8px;
+      width: 90%;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      outline: none;
+      text-align: center;
+    }
+
+    button {
+      margin-top: 20px;
+      background-color: #d63384;
+      color: #fff;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background-color: #c2185b;
+    }
+
+    .result {
+      margin-top: 20px;
+      background: #ffe6ee;
+      padding: 15px;
+      border-radius: 12px;
+      color: #333;
+    }
+
+    .highlight {
+      color: #d63384;
+      font-weight: 600;
+    }
+
+    /* === Quiz Styles === */
+    .quiz-container {
+      background: #fff;
+      width: 90%;
+      max-width: 600px;
+      border-radius: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      padding: 30px;
+      text-align: center;
+      margin: 40px auto;
+    }
+
+    .quiz-container h2 {
+      color: #d63384;
+      margin-bottom: 15px;
+    }
+
+    .question {
+      margin-bottom: 15px;
+      font-weight: 600;
+      color: #333;
+    }
+
+    .options {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .option-btn {
+      background-color: #ffe6ee;
+      border: 1px solid #d63384;
+      border-radius: 10px;
+      padding: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+      color: #d63384;
+      font-weight: 500;
+    }
+
+    .option-btn:hover {
+      background-color: #d63384;
+      color: white;
+    }
+
+    .option-btn.selected {
+      background-color: #d63384;
+      color: white;
+    }
+
+    .btn-container {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .btn {
+      background-color: #d63384;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      padding: 10px 20px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #c2185b;
+    }
+
+    .result {
+      display: none;
+      margin-top: 20px;
+      background: #ffe6ee;
+      padding: 20px;
+      border-radius: 12px;
+      font-size: 18px;
+      color: #333;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
